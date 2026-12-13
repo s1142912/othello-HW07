@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Othello 黑白棋</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<div id="board" role="grid" aria-label="黑白棋棋盤"></div>
+<aside>
+<h1 id="ttl"></h1>
+<div class="score">
+  <div class="pl on" id="pk"><span class="chip k"></span>黑 <b id="nk">2</b></div>
+  <div class="pl" id="pw"><span class="chip s"></span>白 <b id="nw">2</b></div>
+</div>
+<div id="msg"></div>
+<div class="bar">
+  <select id="mode" aria-label="模式"><option value="ai">玩家(黑) vs 電腦(白)</option><option value="2p">雙人對戰</option></select>
+  <button id="re">重新開始</button>
+  <button id="un">悔棋</button>
+  <button id="hi">提示(可吃子數)</button>
+  <button id="mu">背景音樂</button>
+  <button id="sf">音效</button>
+</div>
+<div class="tip">點擊畫面任一處後開始播放背景音樂</div>
+</aside>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
